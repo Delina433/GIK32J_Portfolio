@@ -12,7 +12,7 @@
   <header>
     <nav aria-label="Huvudmeny">
         <ul class="main-nav__list">
-
+            <!--Navigering till alla sidor-->
             <li><a class="main-nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
             <li><a class="main-nav__link" href="index.html" aria-current="page">Om mig</a></li>
             <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
@@ -24,18 +24,19 @@
     </nav>
   </header>
  <main>
+    
     <section class="contact-form">
       <h1>Kontakta mig</h1>
 
-      
+      <!--Skickar datan som står i formulär till filen tack.php-->
       <form class="contact-form__form" action="tack.php" method="post">
-        <div class="contact-form__filed">
+        <div class="contact-form__field">
           <label class="contact-form__label" for="name">Namn</label>
         <input class="contact-form__input" type="text" id="name" name="name" >
         </div>
         
         <br>
-
+       <
         <div class="contact-form__filed">
           <label class="contact-form__label" for="email">E-post</label>
           <input class="contact-form__input" type="email" id="email" name="email" placeholder="exempel@gmail.com" >
@@ -43,14 +44,14 @@
 
         <br>
 
-        <div class="contact-form__filed">
+        <div class="contact-form__field">
             <label class="contact-form__label" for="phone">Telefon</label>
             <input class="contact-form__input" type="tel" id="phone" name="phone" >
         </div>
 
         <br>
 
-        <div class="contact-form__filed">
+        <div class="contact-form__field">
         <label class="contact-form__label" for="subject">Ärende</label>
         <select class="contact-form__select" id="subject" name="subject">
           <option value="jobb"> Jobb </option>
