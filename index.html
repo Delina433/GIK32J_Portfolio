@@ -10,7 +10,7 @@
 </head>
 <body>
   <header>
-    <nav aria-label="Huvudmeny">
+    <nav class="main-nav" aria-label="Huvudmeny">
 
       <ul class=" main-nav__list">
         <li><a class="main-nav__link" href="index.html" aria-current="page">Om mig</a></li>
@@ -30,18 +30,36 @@
       <img class="profile__image" src="images/cute-cartoon-girl-with-hipster-haircut-vector-illustration_1323048-21566.avif" alt="Progilbild">
       <figcaption class="profile__caption"> En färglad bild av mig med en blå hudi och en orange tishert och glasögon </figcaption>
     </figure>
-    <p class="profile__text">Mitt namn är Magdalena jag jag har pluggat inom IT säkerhet i högskolan i tre år.  </p>
+
+    <p class="profile__text"> Hej! Jag heter Magdalena och arbetar som webbutvecklare. 
+      Jag bygger och sköter webbplatser och webbappar.  </p>
+ 
+    <p class="profile__text"> Jag har en kandidatexamen i IT-säkerhet från Högskolan Dalarna. Innan dess arbetade jag två år med IT-support. 
+      Där lärde jag mig att lyssna på användarna och lösa problem steg för steg. </p>
+
+    <p class="profile__text"> Under utbildningen märkte jag att jag tyckte mest om att bygga saker på webben.
+       Därför blev jag webbutvecklare, och nu kan jag använda mina kunskaper om säkerhet för att skydda webbplatserna jag bygger.</p>
+
+    <p class="profile__text"> Jag vill arbeta med webbplatser som är både säkra och lätta att använda för alla. 
+      Därför bryr jag mig om tillgänglighet, alltså att sidor ska fungera även för den som använder skärmläsare eller bara tangentbord.  </p>
+
+    <p class="profile__text"> Jag är nyfiken och gillar att lära mig nya tekniker. Jag trivs med att jobba i team men kan också ta eget ansvar. </p>
     </section>
 
     
   </main>
 
-  <footer>
-    <section class="contact-form" id="kontakt">
-      <p>Mejla mig</p> 
-     <a href="mailto:magdalena@gmail.com">Skicka e-post </a>
-    </section>
-    
-  </footer>
+  <footer class="site-footer">
+    <p class="site-footer__text">Få tag på mig</p>
+    <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
+    <a class="site-footer__link" href="https://www.linkedin.com">Magdalena Andersson på LinkedIn</a>
+
+    <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+    <button type="button" class="site-footer__button" data-js-action="copy-email" 
+        data-email="magdalena.andersson@example.com">
+         Kopiera e-postadress
+    </button>
+    <p class="site-footer_message" data-js-target="copy-message" aria-live="polite"></p>
+</footer>
 </body>
 </html>

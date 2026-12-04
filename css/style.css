@@ -1,0 +1,19 @@
+.main-nav_link{
+    display: inline-block;
+    min-height: 24px;
+    font-size: 24px;
+    padding: 8px 12px;
+}
+.site-footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #ccc;
+  }
+  
+.site-footer__link {
+    display: inline-block;
+    margin-right: 16px;
+  }
+.contact-form__field {
+  margin-bottom: 16px;
+}
