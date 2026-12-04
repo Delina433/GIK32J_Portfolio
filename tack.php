@@ -19,7 +19,7 @@ $text = $_POST['text'] ?? "";
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header class="main-header">
+  <header class="site-header">
     <nav class="main-nav" aria-label="Huvudmeny">
 
         <ul class="main-nav__list">
@@ -31,6 +31,7 @@ $text = $_POST['text'] ?? "";
             <li><a class="main-nav__link" href="cv.html">CV</a></li>
             <li><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
         </ul>
+    </nav>
     
   </header>
  <main>
@@ -46,16 +47,16 @@ $text = $_POST['text'] ?? "";
  </main>
 
   <footer class="site-footer">
-    <p class="site-footer__text">Få tag på mig</p>
+    <p class="site-footer__text">Kontakta mig</p>
     <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
     <a class="site-footer__link" href="https://www.linkedin.com">Magdalena på LinkedIn</a>
 
-    <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+    <!-- JS: När man klickar kopieras e-postadressen och ett meddelande visas i copy-message-->
     <button type="button" class="site-footer__button" data-js-action="copy-email" 
         data-email="magdalena.andersson@example.com">
          Kopiera e-postadress
     </button>
-    <p class="site-footer_message" data-js-target="copy-message" aria-live="polite"></p>
+    <p class="site-footer__message" data-js-target="copy-message" aria-live="polite"></p>
   </footer>
 </body>
 </html>
