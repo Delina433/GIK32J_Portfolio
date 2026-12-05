@@ -3,34 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <meta name="description" content="Den här sidan innehåller en portfolio, med information om en person.">
+  <title>Om mig- Magdalena</title>
+  <meta name="description" content="Protfolio för Magdalena. Här finns information om henne">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header>
-    <nav aria-label="Huvudmeny">
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Huvudmeny">
 
-      <ul>
+      <ul class="main-nav__list">
+        <li><a class="main-nav__link" href="index.html" aria-current="page">Om mig</a></li>
         <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
         <li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
         <li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
+        <li><a class="main-nav__link" href="cv.html">CV</a></li>
         <li><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
       </ul>
       </nav>
   </header>
- <!-- Flera sematiska taggar för strukturering-->  
+  
   <main>
-    <h1> Om oss</h1>
-    <img src="images/itsakerhetliten.jpg" alt="Itskerheticon">
-    <p>Vi är två elever som pluggar på itsäkerhet. </p>
+    <section class="profile"> 
+    <h1> Om mig</h1>
+    <figure class="profile__figure">
+      <img class="profile__image" src="images/cute-cartoon-girl-with-hipster-haircut-vector-illustration_1323048-21566.avif" alt="En bild av Magdalena">
+      <figcaption class="profile__caption">  En färgglad bild av Magdalena med en blå hoodie och en orange t-shirt och glasögon </figcaption>
+    </figure>
 
+    <p class="profile__text"> Hej! Jag heter Magdalena och arbetar som webbutvecklare. 
+      Jag bygger och sköter webbplatser och webbappar.  </p>
+ 
+    <p class="profile__text"> Jag har en kandidatexamen i IT-säkerhet från Högskolan Dalarna. Innan dess arbetade jag två år med IT-support. 
+      Där lärde jag mig att lyssna på användarna och lösa problem steg för steg. </p>
+
+    <p class="profile__text"> Under utbildningen märkte jag att jag tyckte mest om att bygga saker på webben.
+       Därför blev jag webbutvecklare, och nu kan jag använda mina kunskaper om säkerhet för att skydda webbplatserna jag bygger.</p>
+
+    <p class="profile__text"> Jag vill arbeta med webbplatser som är både säkra och lätta att använda för alla. 
+      Därför bryr jag mig om tillgänglighet, alltså att sidor ska fungera även för den som använder skärmläsare eller bara tangentbord.  </p>
+
+    <p class="profile__text"> Jag är nyfiken och gillar att lära mig nya tekniker. Jag trivs med att jobba i team men kan också ta eget ansvar. </p>
+    </section>
+
+    
   </main>
 
-  <footer>
-    Kontakta oss 
-     <a href="mailto:magdalena@gmail.com">Skicka e-post</a>
-  </footer>
+  <footer class="site-footer">
+    <p class="site-footer__text">Kontakta mig</p>
+    <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
+    <a class="site-footer__link" href="https://www.linkedin.com">Magdalena Andersson på LinkedIn</a>
+
+    <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+    <button type="button" class="site-footer__button" data-js-action="copy-email" 
+        data-email="magdalena.andersson@example.com">
+         Kopiera e-postadress
+    </button>
+    <p class="site-footer__message" data-js-target="copy-message" aria-live="polite"></p>
+</footer>
 </body>
 </html>

@@ -1,0 +1,55 @@
+/*Block: site-header (alla sidor)*/
+.site-header{}
+
+/*Block: main-nav (alla sidor)*/
+.main-nav{
+    display: inline-block;
+    min-height: 24px;
+    font-size: 24px;
+    padding: 8px 12px;
+}
+.main-nav__list{}
+.main-nav__link{}
+
+
+/*Block: profile (index.html)*/
+.profile {}
+.profile__figure{}
+.profile__image{}
+.profile__caption{}
+.profile__text{}
+
+/*Block: contact-form (kontakt.h)*/
+.contact-form{}
+.contact-form__form{}
+.contact-form__field{
+    margin-bottom: 16px;
+}
+.contact-form__label{}
+.contact-form__input{}
+.contact-form__select{}
+.contact-form__group{}
+.contact-form__option{}
+.contact-form__radio{}
+.contact-form__textarea{}
+.contact-form__button{}
+
+/*Block: thank-you (tack.php)*/
+.thank-you{}
+.thank-you__title{}
+.thank-you__text{}
+.thank-you__link{}
+
+/*Block: site-footer (alla sidor)*/
+.site-footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid #ccc;
+  }
+.site-footer__text{}
+.site-footer__link {
+    display: inline-block;
+    margin-right: 16px;
+  }
+.site-footer__button{}
+.site-footer__message{}
