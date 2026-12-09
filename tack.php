@@ -22,15 +22,15 @@ $text = $_POST['text'] ?? "";
   <header class="site-header">
     <nav class="main-nav" aria-label="Huvudmeny">
 
-        <ul class="main-nav__list">
-            <!--Navigering till alla sidor-->
-            <li><a class="main-nav__link" href="index.html">Om mig</a></li>
-            <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
-            <li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
-            <li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
-            <li><a class="main-nav__link" href="cv.html">CV</a></li>
-            <li><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
-        </ul>
+      <ul class="main-nav__list">
+        <!--Navigering till alla sidor-->
+        <li><a class="main-nav__link" href="index.html">Om mig</a></li>
+        <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+        <li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
+        <li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
+        <li><a class="main-nav__link" href="cv.html">CV</a></li>
+        <li><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
+      </ul>
     </nav>
     
   </header>
