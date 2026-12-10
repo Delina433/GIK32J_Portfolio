@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontakta mig - Magdalena</title>
+  <title>Kontakta mig - Magdalena Andersson</title>
   <meta name="description" content="Här kan du kontakta Magdalena">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
@@ -11,15 +11,15 @@
 <body>
   <header class="site-header">
     <nav class="main-nav" aria-label="Huvudmeny">
-        <ul class="main-nav__list">
-            <!--Navigering till alla sidor-->
-            <li><a class="main-nav__link" href="index.html">Om mig</a></li>
-            <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
-            <li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
-            <li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
-            <li><a class="main-nav__link" href="cv.html">CV</a></li>
-            <li><a class="main-nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
-        </ul>
+      <ul class="main-nav__list">
+          <!--Navigering till alla sidor-->
+          <li><a class="main-nav__link" href="index.html">Om mig</a></li>
+          <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+          <li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
+          <li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
+          <li><a class="main-nav__link" href="cv.html">CV</a></li>
+          <li><a class="main-nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
+      </ul>
       
     </nav>
   </header>
@@ -32,13 +32,13 @@
       <form class="contact-form__form" action="tack.php" method="post">
         <div class="contact-form__field">
           <label class="contact-form__label" for="name">Namn</label>
-        <input class="contact-form__input" type="text" id="name" name="name" >
+          <input class="contact-form__input" type="text" id="name" name="name" required>
         </div>
         
        
         <div class="contact-form__field">
           <label class="contact-form__label" for="email">E-post</label>
-          <input class="contact-form__input" type="email" id="email" name="email" placeholder="exempel@gmail.com" >
+          <input class="contact-form__input" type="email" id="email" name="email" placeholder="exempel@gmail.com" required>
         </div>
 
      
@@ -79,7 +79,7 @@
         <div class="contact-form__field">
           
           <label class="contact-form__label" for="text">Meddelande</label>
-          <textarea class="contact-form__textarea" id="text" name="text"></textarea>
+          <textarea class="contact-form__textarea" id="text" name="text" required></textarea>
 
         </div>
 
@@ -94,7 +94,7 @@
   <footer class="site-footer">
     <p class="site-footer__text">Kontakta mig</p>
     <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
-    <a class="site-footer__link" href="https://www.linkedin.com">Magdalena på LinkedIn</a>
+    <a class="site-footer__link" href="https://www.linkedin.com">Magdalena Andersson på LinkedIn</a>
 
     <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
     <button type="button" class="site-footer__button" data-js-action="copy-email" 
