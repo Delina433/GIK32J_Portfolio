@@ -2,6 +2,7 @@
 <html lang="sv">
   <head>
     <meta charset="UTF-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mina kompetenser</title>
     <meta
@@ -13,7 +14,30 @@
   </head>
 
   <body>
-    <header>
+    <header class="skills_header">
+      <nav class="main-nav" aria-label="Huvudmeny">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="index.html">Om mig</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="projekt.html">Projekt</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="utbildning.html">Utbildning</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="cv.html" aria-current="page">CV</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="kontakt.html">Kontakt</a>
+          </li>
+        </ul>
+      </nav>
+
       <h1 class="skills__title">Mina kompetenser</h1>
       <p class="skills__description">
         Här kan du se mina kompetenser och erfarenheter.
@@ -65,16 +89,28 @@
         </ul>
       </section>
     </main>
+    <footer class="site-footer">
+      <p class="site-footer__text">Kontakta mig</p>
+      <a class="site-footer__link" href="mailto:magdalena.andersson@example.com"
+        >Skicka e-post till mig</a
+      >
+      <a class="site-footer__link" href="https://www.linkedin.com"
+        >Magdalena Andersson på LinkedIn</a
+      >
 
-    <footer>
-      Kontakta oss
-      <a href="mailto:h2delbe@du.se">Skicka e-post</a>
+      <button
+        type="button"
+        class="site-footer__button"
+        data-js-action="copy-email"
+        data-email="magdalena.andersson@example.com"
+      >
+        Kopiera e-postadress
+      </button>
+      <p
+        class="site-footer__message"
+        data-js-target="copy-message"
+        aria-live="polite"
+      ></p>
     </footer>
   </body>
-</html>
-  <footer>
-    Kontakta oss 
-     <a href="mailto:magdalena@gmail.com">Skicka e-post</a>
-  </footer>
-</body>
 </html>

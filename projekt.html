@@ -1,25 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <meta name="description" content="En mening om vad sidan innehåller.">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
-</head>
-<body>
-  <header>
-    
-  </header>
- <!-- Flera sematiska taggar för strukturering-->  
-  <main>
-    
-  </main>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mina projekt</title>
+    <meta name="description" content="Information om mina projekt." />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="main-nav" aria-label="Huvudmeny">
+        <ul class="main-nav__list">
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="index.html">Om mig</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="projekt.html" aria-current="page"
+              >Projekt</a
+            >
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="utbildning.html">Utbildning</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="cv.html">CV</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="kontakt.html">Kontakt</a>
+          </li>
+        </ul>
+      </nav>
 
-  <footer>
-    Kontakta oss 
-     <a href="mailto:magdalena@gmail.com">Skicka e-post</a>
-  </footer>
-</body>
+      <h1 class="header__title">Mina projekt</h1>
+      <p class="header__description">
+        Här kan du se några av de projekt jag har arbetat med.
+      </p>
+    </header>
+
+    <main class="projects">
+      <section class="projects__section">
+        <h2 class="projects__title">Tidigare projekt</h2>
+
+        <article class="projects__card">
+          <h3 class="projects__card-title">Projekt 1: Personlig webbplats</h3>
+          <p class="projects__description">
+            Jag har skapat en personlig webbplats med HTML och CSS. Webbplatsen
+            presenterar mina kompetenser, erfarenheter och projekt.
+          </p>
+        </article>
+
+        <article class="projects__card">
+          <h3 class="projects__card-title">Projekt 2: Databasprojekt</h3>
+          <p class="projects__description">
+            Jag har arbetat med att skapa och hantera en databas där information
+            kan lagras, organiseras och hämtas.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="site-footer__text">Kontakta mig</p>
+      <a class="site-footer__link" href="mailto:magdalena.andersson@example.com"
+        >Skicka e-post till mig</a
+      >
+      <a class="site-footer__link" href="https://www.linkedin.com"
+        >Magdalena Andersson på LinkedIn</a
+      >
+
+      <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+      <button
+        type="button"
+        class="site-footer__button"
+        data-js-action="copy-email"
+        data-email="magdalena.andersson@example.com"
+      >
+        Kopiera e-postadress
+      </button>
+      <p
+        class="site-footer__message"
+        data-js-target="copy-message"
+        aria-live="polite"
+      ></p>
+    </footer>
+  </body>
 </html>
