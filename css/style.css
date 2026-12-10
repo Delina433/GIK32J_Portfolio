@@ -26,6 +26,8 @@
 }
 .profile__text {
 }
+.profile__title {
+}
 
 /*Block: contact-form (kontakt.h)*/
 .contact-form {
@@ -50,6 +52,8 @@
 .contact-form__textarea {
 }
 .contact-form__button {
+}
+.contact-form__title {
 }
 
 /*Block: thank-you (tack.php)*/

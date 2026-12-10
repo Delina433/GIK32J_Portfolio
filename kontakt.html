@@ -26,7 +26,7 @@
  <main>
     
     <section class="contact-form">
-      <h1>Kontaktformulär</h1>
+      <h1 class="contact-form__title">Kontaktformulär</h1>
 
       <!--Skickar datan som står i formulär till filen tack.php-->
       <form class="contact-form__form" action="tack.php" method="post">
@@ -34,21 +34,16 @@
           <label class="contact-form__label" for="name">Namn</label>
           <input class="contact-form__input" type="text" id="name" name="name" required>
         </div>
-        
-       
+         
         <div class="contact-form__field">
           <label class="contact-form__label" for="email">E-post</label>
           <input class="contact-form__input" type="email" id="email" name="email" placeholder="exempel@gmail.com" required>
         </div>
 
-     
-
         <div class="contact-form__field">
             <label class="contact-form__label" for="phone">Telefon</label>
             <input class="contact-form__input" type="tel" id="phone" name="phone" >
         </div>
-
-     
 
         <div class="contact-form__field">
         <label class="contact-form__label" for="subject">Ärende</label>
@@ -59,7 +54,6 @@
         </select>
         </div>
 
-        
         <fieldset class="contact-form__group">
           <legend>Hur vill du bli kontaktad?</legend>
           <div class="contact-form__option"> 
@@ -74,8 +68,6 @@
           </div>
 
         </fieldset>
-
-       
         <div class="contact-form__field">
           
           <label class="contact-form__label" for="text">Meddelande</label>
@@ -84,8 +76,6 @@
         </div>
 
           <button class="contact-form__button" type="submit">Skicka</button>
-        
-
       </form>
     </section>
 
