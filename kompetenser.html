@@ -4,24 +4,21 @@
     <meta charset="UTF-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mina kompetenser</title>
-    <meta
-      name="description"
-      content="Den här sidan visar våra kompetenser och erfarenheter."
-    />
+    <title>Mina kompetenser - Magdalena Andersson</title>
+    <meta name="description" content="Den här sidan visar Magdalena Anderssons kompetenser och erfarenheter."/>
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
   </head>
 
   <body>
-    <header class="skills_header">
+    <header class="site-header">
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
           <li class="main-nav__item">
             <a class="main-nav__link" href="index.html">Om mig</a>
           </li>
           <li class="main-nav__item">
-            <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+            <a class="main-nav__link" href="kompetenser.html" aria-current="page">Kompetenser</a>
           </li>
           <li class="main-nav__item">
             <a class="main-nav__link" href="projekt.html">Projekt</a>
@@ -30,7 +27,7 @@
             <a class="main-nav__link" href="utbildning.html">Utbildning</a>
           </li>
           <li class="main-nav__item">
-            <a class="main-nav__link" href="cv.html" aria-current="page">CV</a>
+            <a class="main-nav__link" href="cv.html" >CV</a>
           </li>
           <li class="main-nav__item">
             <a class="main-nav__link" href="kontakt.html">Kontakt</a>
@@ -38,14 +35,16 @@
         </ul>
       </nav>
 
-      <h1 class="skills__title">Mina kompetenser</h1>
-      <p class="skills__description">
-        Här kan du se mina kompetenser och erfarenheter.
-      </p>
+      
     </header>
 
     <main>
       <section class="skills">
+        <h1 class="skills__heading">Mina kompetenser</h1>
+        <p class="skills__description">
+          Här kan du se mina kompetenser och erfarenheter.
+        </p>
+
         <h2 class="skills__title">Tekniska kompetenser</h2>
         <p class="skills__description">
           Jag har kunskaper inom programmering och IT. Jag arbetar med olika
@@ -60,7 +59,7 @@
         </ul>
       </section>
 
-      <section>
+      <section class="skills">
         <h2 class="skills__title">Kommunikationskompetenser</h2>
         <p class="skills__description">
           Jag har erfarenhet av att kommunicera effektivt med olika målgrupper
@@ -75,7 +74,7 @@
         </ul>
       </section>
 
-      <section>
+      <section class="skills">
         <h2 class="skills__title">Språkkunskaper</h2>
         <p class="skills__description">
           Jag behärskar flera språk och kan kommunicera med människor från olika
@@ -97,7 +96,8 @@
       <a class="site-footer__link" href="https://www.linkedin.com"
         >Magdalena Andersson på LinkedIn</a
       >
-
+      <!-- JS: När man klickar kopieras e-postadressen och ett meddelande visas i copy-message-->
+      
       <button
         type="button"
         class="site-footer__button"

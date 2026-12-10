@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <meta name="description" content="En mening om vad sidan innehåller." />
+    <title>Mina utbildningar - Magdalena Andersson</title>
+    <meta name="description" content="Magdalenas utbildningar och certifieringar." />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <header>
+    <header class="site-header">
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
           <li class="main-nav__item">
@@ -22,10 +22,10 @@
             <a class="main-nav__link" href="projekt.html">Projekt</a>
           </li>
           <li class="main-nav__item">
-            <a class="main-nav__link" href="utbildning.html">Utbildning</a>
+            <a class="main-nav__link" href="utbildning.html" aria-current="page">Utbildning</a>
           </li>
           <li class="main-nav__item">
-            <a class="main-nav__link" href="cv.html" aria-current="page">CV</a>
+            <a class="main-nav__link" href="cv.html">CV</a>
           </li>
           <li class="main-nav__item">
             <a class="main-nav__link" href="kontakt.html">Kontakt</a>
@@ -33,36 +33,39 @@
         </ul>
       </nav>
 
-      <h1 class="utbildnins__title">Mina utbildningar</h1>
-      <p class="utbildnins__description">
-        Här kan du se mina utbildningar och certifieringar.
-      </p>
+      
     </header>
 
     <main>
-      <section class="utbildnins">
-        <h2 class="utbildnins__title">Utbildningar</h2>
-        <p class="utbildnins__description">
+      <section class="education">
+
+        <h1 class="education__heading">Mina utbildningar</h1>
+        <p class="education__description">
+          Här kan du se mina utbildningar och certifieringar.
+        </p>
+
+        <h2 class="education__title">Utbildningar</h2>
+        <p class="education__description">
           Jag har genomgått flera utbildningar inom IT och webbutveckling. Här
           är några av dem:
         </p>
-        <ul class="utbildnins__list">
-          <li class="utbildnins__item">Webbutveckling - Grundkurs</li>
-          <li class="utbildnins__item">IT-säkerhet - Certifiering</li>
-          <li class="utbildnins__item">Databashantering - Avancerad nivå</li>
+        <ul class="education__list">
+          <li class="education__item">Webbutveckling - Grundkurs</li>
+          <li class="education__item">IT-säkerhet - Certifiering</li>
+          <li class="education__item">Databashantering - Avancerad nivå</li>
         </ul>
       </section>
 
-      <section>
-        <h2 class="utbildnins__title">Certifieringar</h2>
-        <p class="utbildnins__description">
+      <section class="education">
+        <h2 class="education__title">Certifieringar</h2>
+        <p class="education__description">
           Jag har även erhållit flera certifieringar som bevis på mina kunskaper
           och färdigheter inom IT och webbutveckling.
         </p>
-        <ul class="utbildnins__list">
-          <li class="utbildnins__item">Certified Web Developer</li>
-          <li class="utbildnins__item">Certified IT Security Specialist</li>
-          <li class="utbildnins__item">Certified Database Administrator</li>
+        <ul class="education__list">
+          <li class="education__item">Certified Web Developer</li>
+          <li class="education__item">Certified IT Security Specialist</li>
+          <li class="education__item">Certified Database Administrator</li>
         </ul>
       </section>
     </main>
@@ -76,7 +79,7 @@
         >Magdalena Andersson på LinkedIn</a
       >
 
-      <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+      <!-- JS: När man klickar kopieras e-postadressen och ett meddelande visas i copy-message-->
       <button
         type="button"
         class="site-footer__button"

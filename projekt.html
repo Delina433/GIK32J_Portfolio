@@ -3,59 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mina projekt</title>
+    <title>Mina projekt - Magdalena Andersson</title>
     <meta name="description" content="Information om mina projekt." />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <header class="header">
+    <header class="site-header">
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
-          <li class="main-nav__item">
-            <a class="main-nav__link" href="index.html">Om mig</a>
-          </li>
-          <li class="main-nav__item">
-            <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
-          </li>
-          <li class="main-nav__item">
-            <a class="main-nav__link" href="projekt.html" aria-current="page"
-              >Projekt</a
-            >
-          </li>
-          <li class="main-nav__item">
-            <a class="main-nav__link" href="utbildning.html">Utbildning</a>
-          </li>
-          <li class="main-nav__item">
-            <a class="main-nav__link" href="cv.html">CV</a>
-          </li>
-          <li class="main-nav__item">
-            <a class="main-nav__link" href="kontakt.html">Kontakt</a>
-          </li>
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="projekt.html" aria-current="page">Projekt</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="cv.html">CV</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
         </ul>
       </nav>
 
-      <h1 class="header__title">Mina projekt</h1>
-      <p class="header__description">
-        Här kan du se några av de projekt jag har arbetat med.
-      </p>
+      
     </header>
 
-    <main class="projects">
-      <section class="projects__section">
-        <h2 class="projects__title">Tidigare projekt</h2>
+    <main>
+      <section class="project">
+        <h1 class="project__heading">Mina projekt</h1>
+        <p class="project__description">
+          Här kan du se några av de projekt jag har arbetat med.
+        </p>
 
-        <article class="projects__card">
-          <h3 class="projects__card-title">Projekt 1: Personlig webbplats</h3>
-          <p class="projects__description">
+        <h2 class="project__title">Tidigare projekt</h2>
+
+        <article class="project-card">
+          <h3 class="project-card__title">Projekt 1: Personlig webbplats</h3>
+          <p class="project-card__text">
             Jag har skapat en personlig webbplats med HTML och CSS. Webbplatsen
             presenterar mina kompetenser, erfarenheter och projekt.
           </p>
         </article>
 
-        <article class="projects__card">
-          <h3 class="projects__card-title">Projekt 2: Databasprojekt</h3>
-          <p class="projects__description">
+        <article class="project-card">
+          <h3 class="project-card__title">Projekt 2: Databasprojekt</h3>
+          <p class="project-card__text">
             Jag har arbetat med att skapa och hantera en databas där information
             kan lagras, organiseras och hämtas.
           </p>
@@ -72,7 +60,7 @@
         >Magdalena Andersson på LinkedIn</a
       >
 
-      <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+      <!-- JS: När man klickar kopieras e-postadressen och ett meddelande visas i copy-message-->
       <button
         type="button"
         class="site-footer__button"

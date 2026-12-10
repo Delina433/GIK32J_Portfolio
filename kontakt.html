@@ -13,12 +13,12 @@
     <nav class="main-nav" aria-label="Huvudmeny">
       <ul class="main-nav__list">
           <!--Navigering till alla sidor-->
-          <li><a class="main-nav__link" href="index.html">Om mig</a></li>
-          <li><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
-          <li><a class="main-nav__link" href="projekt.html">Projekt</a></li>
-          <li><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
-          <li><a class="main-nav__link" href="cv.html">CV</a></li>
-          <li><a class="main-nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="projekt.html">Projekt</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="cv.html">CV</a></li>
+          <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html" aria-current="page">Kontakt</a></li>
       </ul>
       
     </nav>
@@ -26,7 +26,7 @@
  <main>
     
     <section class="contact-form">
-      <h1 class="contact-form__title">Kontaktformulär</h1>
+      <h1 class="contact-form__heading">Kontaktformulär</h1>
 
       <!--Skickar datan som står i formulär till filen tack.php-->
       <form class="contact-form__form" action="tack.php" method="post">
@@ -86,7 +86,7 @@
     <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
     <a class="site-footer__link" href="https://www.linkedin.com">Magdalena Andersson på LinkedIn</a>
 
-    <!-- JS: När man klickar kopieras e-postdaressen och ett medelande vissas i copy-message-->
+    <!-- JS: När man klickar kopieras e-postadressen och ett meddelande visas i copy-message-->
     <button type="button" class="site-footer__button" data-js-action="copy-email" 
         data-email="magdalena.andersson@example.com">
          Kopiera e-postadress

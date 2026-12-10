@@ -5,14 +5,32 @@
 
 /*Block: main-nav (alla sidor)*/
 .main-nav {
-  display: inline-block;
   min-height: 24px;
   font-size: 24px;
   padding: 8px 12px;
 }
 .main-nav__list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  padding: 15px;
+  margin: 0;
 }
+.main-nav__item {
+
+}
+  
 .main-nav__link {
+  display: inline-block;
+  min-height: 24px;
+  padding: 8px 12px;
+  font-size: 24px;
+  text-decoration: none;
+  color: black;
+}
+.main-nav__link:hover {
+  text-decoration: underline;
 }
 
 /*Block: profile (index.html)*/
@@ -21,15 +39,16 @@
 .profile__figure {
 }
 .profile__image {
+  
 }
 .profile__caption {
 }
 .profile__text {
 }
-.profile__title {
+.profile__heading {
 }
 
-/*Block: contact-form (kontakt.h)*/
+/*Block: contact-form (kontakt.html)*/
 .contact-form {
 }
 .contact-form__form {
@@ -53,7 +72,7 @@
 }
 .contact-form__button {
 }
-.contact-form__title {
+.contact-form__heading {
 }
 
 /*Block: thank-you (tack.php)*/
@@ -79,33 +98,76 @@
   margin-right: 16px;
 }
 .site-footer__button {
-}
-.site-footer__message {
-}
-
-.main-nav__list {
-  display: flex;
-  justify-content: center;
-  gap: 25px;
-  list-style: none;
-  padding: 15px;
-  margin: 0;
-}
-
-.main-nav__link {
-  text-decoration: none;
-  color: black;
-}
-
-.main-nav__link:hover {
-  text-decoration: underline;
-}
-
-
-.site-footer__button {
   padding: 12px 20px;
   min-height: 44px;
   min-width: 44px;
   margin: 8px;
   cursor: pointer;
 }
+.site-footer__message {
+}
+/*Block: skills (kompetenser.html)*/
+.skills {
+}
+.skills__heading {
+}
+.skills__description {
+}
+.skills__list {
+}
+.skills__item {
+}
+.skills__title {
+}
+
+/*Block: education (utbildning.html)*/
+.education {
+}
+.education__heading {
+}
+.education__description {
+}
+.education__list {
+}
+.education__item {
+} 
+.education__title {
+}
+
+/*Block: project (projekt.html)*/
+.project {
+}
+.project__heading {
+}
+.project__title {
+}
+.project__description {
+}
+
+/*Block: project-card (projekt.html)*/
+.project-card {
+}
+.project-card__title{
+
+}
+.project-card__text {
+
+}
+
+/*Block: cv (cv.html)*/
+.cv {
+}
+.cv__heading {
+}
+.cv__description {
+}
+.cv__list {
+}
+.cv__item {
+}
+.cv__title {
+}
+
+
+
+
