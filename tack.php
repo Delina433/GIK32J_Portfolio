@@ -1,3 +1,5 @@
+<!--Läser datan från formuläret. Nyckeln är fältets name-attribut. -->
+<!-- ?? "" ger tom text om ett värde saknas, till exempel om ingen radioknapp är vald.-->
 <?php 
 
 $name = $_POST['name'] ?? "";
@@ -13,6 +15,7 @@ $text = $_POST['text'] ?? "";
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO: egen titel och beskrivning på varje sida -->s
   <title>Tack – Magdalena Andersson</title>
   <meta name="description" content="Bekräftelse av ditt meddelande har skickats">
   <link rel="stylesheet" href="css/style.css">
@@ -20,6 +23,7 @@ $text = $_POST['text'] ?? "";
 </head>
 <body>
   <header class="site-header">
+    <!-- aria-label och aria-current: skärmläsaren säger vilken meny det är och vilken sida man står på -->
     <nav class="main-nav" aria-label="Huvudmeny">
 
       <ul class="main-nav__list">
@@ -35,12 +39,13 @@ $text = $_POST['text'] ?? "";
     
   </header>
  <main>
-
+  <!-- Svaret visas med datan från formuläret. htmlspecialchars() gör att kod som skrivits i formuläret visas som text och inte körs (skydd mot XSS) -->
   <section class="thank-you">
     <h1 class= "thank-you__heading"> Tack för ditt meddelande! </h1>
     <p class= "thank-you__text"> Hej <?=htmlspecialchars ($name)?>, ditt ärende gäller <?=htmlspecialchars ($subject)?></p>
     <p class= "thank-you__text"> Jag kontaktar dig via <?=htmlspecialchars ($contact)?></p>
     <p class= "thank-you__text"> Ditt meddelande: <?=htmlspecialchars ($text)?></p>
+    <!-- Länk tillbaka, så att tangentbordsanvändare snabbt kommer vidare efter svaret -->
     <a class= "thank-you__link" href="index.html">Tillbaka till startsidan</a>
   </section>
 
@@ -48,6 +53,8 @@ $text = $_POST['text'] ?? "";
 
   <footer class="site-footer">
     <p class="site-footer__text">Kontakta mig</p>
+  
+    <!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas --><!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas -->
     <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
     <a class="site-footer__link" href="https://www.linkedin.com">Magdalena på LinkedIn</a>
 
