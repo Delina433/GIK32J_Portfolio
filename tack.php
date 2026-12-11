@@ -37,7 +37,7 @@ $text = $_POST['text'] ?? "";
  <main>
 
   <section class="thank-you">
-    <h1 class= "thank-you__title"> Tack för ditt meddelande! </h1>
+    <h1 class= "thank-you__heading"> Tack för ditt meddelande! </h1>
     <p class= "thank-you__text"> Hej <?=htmlspecialchars ($name)?>, ditt ärende gäller <?=htmlspecialchars ($subject)?></p>
     <p class= "thank-you__text"> Jag kontaktar dig via <?=htmlspecialchars ($contact)?></p>
     <p class= "thank-you__text"> Ditt meddelande: <?=htmlspecialchars ($text)?></p>
