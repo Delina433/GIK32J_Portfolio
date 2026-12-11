@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" >
     <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <!-- SEO: egen titel och beskrivning på varje sida -->
     <title>Mina utbildningar - Magdalena Andersson</title>
     <meta name="description" content="Magdalenas utbildningar och certifieringar." >
     <link rel="stylesheet" href="css/style.css" >
@@ -10,6 +11,7 @@
   </head>
   <body>
     <header class="site-header">
+      <!-- aria-label och aria-current: skärmläsaren säger vilken meny det är och vilken sida man står på -->
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
           <li class="main-nav__item">
@@ -37,8 +39,9 @@
     </header>
 
     <main>
+      <!-- section: utbildningar och certifieringar är två teman med var sin rubrik. BEM: "education" är blocket -->
       <section class="education">
-
+        <!-- En h1 per sida, sedan h2 för varje del. Inga nivåer hoppas över -->
         <h1 class="education__heading">Mina utbildningar</h1>
         <p class="education__description">
           Här kan du se mina utbildningar och certifieringar.
@@ -49,19 +52,21 @@
           Jag har genomgått flera utbildningar inom IT och webbutveckling. Här
           är några av dem:
         </p>
+        <!-- ul: en lista, så att skärmläsaren säger hur många punkter den har -->
         <ul class="education__list">
           <li class="education__item">Webbutveckling - Grundkurs</li>
           <li class="education__item">IT-säkerhet - Certifiering</li>
           <li class="education__item">Databashantering - Avancerad nivå</li>
         </ul>
       </section>
-
+      <!-- section: utbildningar och certifieringar är två teman med var sin rubrik. BEM: "education" är blocket -->
       <section class="education">
         <h2 class="education__title">Certifieringar</h2>
         <p class="education__description">
           Jag har även erhållit flera certifieringar som bevis på mina kunskaper
           och färdigheter inom IT och webbutveckling.
         </p>
+        <!-- ul: en lista, så att skärmläsaren säger hur många punkter den har -->
         <ul class="education__list">
           <li class="education__item">Certified Web Developer</li>
           <li class="education__item">Certified IT Security Specialist</li>
@@ -71,6 +76,7 @@
     </main>
 
     <footer class="site-footer">
+      <!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas -->
       <p class="site-footer__text">Kontakta mig</p>
       <a class="site-footer__link" href="mailto:magdalena.andersson@example.com"
         >Skicka e-post till mig</a

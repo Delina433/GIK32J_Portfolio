@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" >
     <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <!-- SEO: egen titel och beskrivning på varje sida -->
     <title>Mitt CV - Magdalena Andersson</title>
     <meta
       name="description"
@@ -12,6 +13,7 @@
   </head>
   <body>
     <header class="site-header">
+      <!-- aria-label och aria-current: skärmläsaren säger vilken meny det är och vilken sida man står på -->
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
           <li class="main-nav__item">
@@ -37,7 +39,9 @@
       
     </header>
     <main>
+      <!-- section: varje del av CV:t är ett eget tema med en egen rubrik. BEM: "cv" är blocket -->
       <section class="cv">
+        <!-- En h1 per sida, sedan h2 för varje del. Inga nivåer hoppas över -->
         <h1 class="cv__heading">Mitt CV</h1>
         <p class="cv__description">
           Här kan du se mina kompetenser och erfarenheter.
@@ -54,6 +58,7 @@
 
       <section class="cv">
         <h2 class="cv__title">Personlig information</h2>
+        <!-- ul: varje jobb är en punkt i listan. strong markerar yrkestiteln som viktig -->
         <ul class="cv__list">
           <li class="cv__item">Namn: Magdalena Andersson</li>
           <li class="cv__item">Adress: Exempelgatan 1, 123 45 Stockholm</li>
@@ -64,6 +69,7 @@
 
       <section class="cv">
         <h2 class="cv__title">Arbetslivserfarenhet</h2>
+        <!-- ul: varje jobb är en punkt i listan. strong markerar yrkestiteln som viktig -->
         <ul class="cv__list">
           <li class="cv__item">
             <strong>Webbutvecklare</strong> - Företag AB (2023 - nuvarande)
@@ -81,6 +87,7 @@
 
       <section class="cv">
         <h2 class="cv__title">Utbildning</h2>
+        <!-- ul: varje jobb är en punkt i listan. strong markerar yrkestiteln som viktig -->
         <ul class="cv__list">
           <li class="cv__item">
             <strong>IT-säkerhet - Kandidat</strong> - Högskolan Dalarna
@@ -93,6 +100,7 @@
       </section>
     </main>
     <footer class="site-footer">
+      <!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas -->
       <p class="site-footer__text">Kontakta mig</p>
       <a class="site-footer__link" href="mailto:magdalena.andersson@example.com"
         >Skicka e-post till mig</a
