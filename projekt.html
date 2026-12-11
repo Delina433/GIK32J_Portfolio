@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="sv">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mina projekt - Magdalena Andersson</title>
-    <meta name="description" content="Information om mina projekt." />
-    <link rel="stylesheet" href="css/style.css" />
+    <meta name="description" content="Information om mina projekt.">
+    <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
   </head>
   <body>
@@ -39,6 +39,13 @@
             Jag har skapat en personlig webbplats med HTML och CSS. Webbplatsen
             presenterar mina kompetenser, erfarenheter och projekt.
           </p>
+          <!-- JS: När man klickar visas eller döljs mer information om projektet i project__details -->
+          <button type="button" class="project-card__button" 
+            data-js-action="toggle-details" data-project-id="1">
+            Visa mer om projektet </button>
+            <div class="project-card__details" data-js-target="project-details" data-project-id="1" hidden>
+              <p class="project-card__text"> Tekniker: HTML och CSS, jag lärde mig att bygga en tydlig struktur med semantiska taggar.</p>
+            </div>       
         </article>
 
         <article class="project-card">
@@ -47,6 +54,13 @@
             Jag har arbetat med att skapa och hantera en databas där information
             kan lagras, organiseras och hämtas.
           </p>
+          <!-- JS: När man klickar visas eller döljs mer information om projektet i project__details -->
+          <button type="button" class="project-card__button" 
+            data-js-action="toggle-details" data-project-id="2">
+            Visa mer om projektet </button>
+            <div class="project-card__details" data-js-target="project-details" data-project-id="2" hidden>
+              <p class="project-card__text"> Tekniker: SQL, jag lärde mig att skapa tabeller, skriva frågor och hantera data.</p>
+            </div>
         </article>
       </section>
     </main>
