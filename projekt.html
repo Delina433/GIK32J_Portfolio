@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO: egen titel och beskrivning på varje sida -->
     <title>Mina projekt - Magdalena Andersson</title>
     <meta name="description" content="Information om mina projekt.">
     <link rel="stylesheet" href="css/style.css">
@@ -10,6 +11,7 @@
   </head>
   <body>
     <header class="site-header">
+      <!-- aria-label och aria-current: skärmläsaren säger vilken meny det är och vilken sida man står på -->
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
           <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
@@ -30,9 +32,10 @@
         <p class="project__description">
           Här kan du se några av de projekt jag har arbetat med.
         </p>
-
+        <!-- Rubrikordning: h1 → h2 → h3, inga nivåer hoppas över -->
         <h2 class="project__title">Tidigare projekt</h2>
 
+        <!-- article: varje projekt är en fristående del. BEM: project-card är ett eget block som kan återanvändas -->
         <article class="project-card">
           <h3 class="project-card__title">Projekt 1: Personlig webbplats</h3>
           <p class="project-card__text">
@@ -43,6 +46,7 @@
           <button type="button" class="project-card__button" 
             data-js-action="toggle-details" data-project-id="1">
             Visa mer om projektet </button>
+            <!-- hidden: rutan är dold tills JS visar den. data-project-id kopplar ihop rutan med rätt knapp -->
             <div class="project-card__details" data-js-target="project-details" data-project-id="1" hidden>
               <p class="project-card__text"> Tekniker: HTML och CSS, jag lärde mig att bygga en tydlig struktur med semantiska taggar.</p>
             </div>       
@@ -54,7 +58,7 @@
             Jag har arbetat med att skapa och hantera en databas där information
             kan lagras, organiseras och hämtas.
           </p>
-          <!-- JS: När man klickar visas eller döljs mer information om projektet i project__details -->
+          <!-- JS: När man klickar visas eller döljs mer information om projektet i project-details -->
           <button type="button" class="project-card__button" 
             data-js-action="toggle-details" data-project-id="2">
             Visa mer om projektet </button>
@@ -64,9 +68,10 @@
         </article>
       </section>
     </main>
-
+    
     <footer class="site-footer">
       <p class="site-footer__text">Kontakta mig</p>
+      <!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas -->
       <a class="site-footer__link" href="mailto:magdalena.andersson@example.com"
         >Skicka e-post till mig</a
       >
