@@ -1,1 +1,49 @@
 /*Flexbox och Grid*/
+
+/* ===== Delina 1: header, meny, footer, profil ===== */
+.site-header {
+}
+.main-nav {
+}
+.main-nav__list {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  list-style: none;
+  padding: 15px;
+  margin: 0;
+}
+.main-nav__item {
+}
+.site-footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid #ccc;
+}
+.profile {
+}
+.profile__figure {
+}
+.contact-form__form {
+}
+.thank-you {
+}
+
+
+/* ===== Bernice 2: projekt, kompetenser, utbildning, CV ===== */
+.project {
+}
+.project-card {
+}
+.skills {
+}
+.skills__list {
+}
+.education {
+}
+.education__list {
+}
+.cv {
+}
+.cv__list {
+}
