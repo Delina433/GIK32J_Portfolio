@@ -1,20 +1,41 @@
 /*Variabler och grundläggande typografi*/
-:root {
-
+:root { 
+    --color-bg: #ebf0e5; /*Bakgrund hela sidan*/
+    --color-surface: #ffffff; /*Bakgrund på kort, formulär...*/
+    --color-text: #171c13; /*text*/
+    --color-muted: #48533d;  /*Mindre viktig text*/
+    --color-primary: #2c3426; /* Header, footer, knappar*/
+    --color-accent: #96a388; /*kantlinjer och avdelare*/
+    --color-featured: #c2ccb6; /*bakgrund på framhävdaprojektkoet*/
+    --font-heading: Georgia, "Times New Roman", serif;
+    --font-body: system-ui, Arial, sans-serif;
 }
-
+/*------Grund--------*/
 body {
-
+    margin: 0;
+    line-height: 1.5 ;
+    background-color: var(--color-bg) ; 
+    color: var(--color-text);
+    font-family: var(--font-body);
 }
 h1, h2, h3 {
+    /*color ärvs av body*/
+    line-height: 1.2;
+    margin: 0 0 0.5rem;
+    font-family: var(--font-heading);
 
 }
 p {
-
+    margin: 0 0 0.5rem;
 }
 img {
-
+    max-width: 100%;
+    height: auto;
 }
 a {
-
+   color: var(--color-primary);
+}
+:focus-visible{
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
 }
