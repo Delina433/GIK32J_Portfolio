@@ -1,12 +1,12 @@
 /*Variabler och grundläggande typografi*/
 :root { 
-    --color-bg: #ebf0e5; /*Bakgrund hela sidan*/
+    --color-bg: #eeeed3; /*Bakgrund hela sidan*/
     --color-surface: #ffffff; /*Bakgrund på kort, formulär...*/
-    --color-text: #171c13; /*text*/
-    --color-muted: #48533d;  /*Mindre viktig text*/
-    --color-primary: #2c3426; /* Header, footer, knappar*/
-    --color-accent: #96a388; /*kantlinjer och avdelare*/
-    --color-featured: #c2ccb6; /*bakgrund på framhävdaprojektkoet*/
+    --color-text: #162d18; /*text*/
+    --color-muted: #475e37;  /*Mindre viktig text*/
+    --color-primary: #162d18; /* Header, footer, knappar*/
+    --color-accent: #7e9a77; /*kantlinjer och avdelare*/
+    --color-featured: #bdc8b3; /*bakgrund på framhävdaprojektkoet*/
     --font-heading: Georgia, "Times New Roman", serif;
     --font-body: system-ui, Arial, sans-serif;
 }
@@ -33,9 +33,9 @@ img {
     height: auto;
 }
 a {
-   color: var(--color-primary);
+   color: var(--color-muted);
 }
 :focus-visible{
-    outline: 3px solid var(--color-primary);
+    outline: 3px solid var(--color-bg);
     outline-offset: 3px;
 }

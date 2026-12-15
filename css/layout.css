@@ -2,6 +2,14 @@
 
 /* ===== Delina 1: header, meny, footer, profil ===== */
 .site-header {
+  background-color: var(--color-primary);
+  padding: 1rem 2rem;
+  
+}
+main{
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 2rem;
 }
 .main-nav {
 }
@@ -12,6 +20,10 @@
   list-style: none;
   padding: 15px;
   margin: 0;
+}
+
+.main-nav__list:hover{
+
 }
 .main-nav__item {
 }
