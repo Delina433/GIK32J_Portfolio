@@ -124,10 +124,27 @@
 }
 /*tack- sidam (thanck php)*/
 .thank-you__heading {
+  color: var(--color-primary);
+  font-size: clamp(1.65rem, 5vw, 2.25rem);
+  margin-bottom: 1.5;
 }
 .thank-you__text {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
 }
 .thank-you__link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem  1.5rem;
+  min-height: 2.75;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  text-decoration: none;
+  border-radius: 6px;
+}
+.thank-you__link:hover{
+  background-color: var(--color-muted);
 }
 
 
