@@ -1,7 +1,6 @@
 /*Flexbox och Grid: Hur saker plaseras*/
 
-
-main{
+main {
   max-width: 75rem;
   margin: 0 auto;
   padding: 2rem;
@@ -10,7 +9,6 @@ main{
 .site-header {
   background-color: var(--color-primary);
   padding: 1rem 2rem;
-  
 }
 
 .main-nav {
@@ -25,8 +23,7 @@ main{
   margin: 0;
 }
 
-.main-nav__list:hover{
-
+.main-nav__list:hover {
 }
 .main-nav__item {
 }
@@ -61,33 +58,87 @@ main{
 }
 
 /*Mobil: menyn får radbryta och länkarna blir mindre*/
-@media(max-width: 37.5rem){
-  .main-nav__list{
+@media (max-width: 37.5rem) {
+  .main-nav__list {
     flex-wrap: wrap;
     gap: 0.5rem;
     padding: 0.625rem;
   }
-  .main-nav__link{
+  .main-nav__link {
     font-size: 1rem;
     padding: 0.5rem;
   }
 }
 
-
 /* ===== Bernice 2: projekt, kompetenser, utbildning, CV ===== */
+
+/*Grid: projektkort*/
 .project {
+  padding: 24px;
 }
 .project-card {
+  background-color: var(--color-surface);
+  padding: 34px;
+  border-radius: 8px;
+  gap: 24px;
 }
+
+.project__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+  .project__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/*Grid: kompetenser*/
+
 .skills {
+  padding: 24px;
+  margin-bottom: 24px;
 }
 .skills__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 0;
+  margin-top: 20px;
+  list-style: none;
 }
+
+@media (min-width: 768px) {
+  .skills__list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* utbildning list*/
 .education {
+  padding: 24px;
+  margin-bottom: 24px;
 }
 .education__list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 16px;
 }
+
+/*CV: utbildning*/
+
 .cv {
+  padding: 24px;
+  margin-bottom: 16px;
 }
 .cv__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
 }

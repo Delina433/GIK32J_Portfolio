@@ -1,45 +1,60 @@
 /*Variabler och grundläggande typografi*/
-:root { 
-    --color-bg: #e1e2e1; /*Bakgrund hela sidan*/
-    --color-surface: #ffffff; /*Bakgrund på kort, formulär...*/
-    --color-text: #0d1b2a; /*text*/
-    --color-muted: #3B526B;  /*Mindre viktig text*/
-    --color-primary: #1b3b6f; /* Header, footer, knappar*/
-    --color-accent: #3B526B; /*kantlinjer och avdelare*/
-    --color-featured: #C2C8CF; /*bakgrund på framhävdaprojektkoet*/
-    --font-heading: Georgia, "Times New Roman", serif;
-    --font-body: system-ui, Arial, sans-serif;
+:root {
+  --color-bg: #e1e2e1; /*Bakgrund hela sidan*/
+  --color-surface: #ffffff; /*Bakgrund på kort, formulär...*/
+  --color-text: #0d1b2a; /*text*/
+  --color-muted: #3b526b; /*Mindre viktig text*/
+  --color-primary: #1b3b6f; /* Header, footer, knappar*/
+  --color-accent: #3b526b; /*kantlinjer och avdelare*/
+  --color-featured: #c2c8cf; /*bakgrund på framhävdaprojektkoet*/
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: system-ui, Arial, sans-serif;
 }
 * {
   box-sizing: border-box;
 }
 /*------Grund--------*/
 body {
-    margin: 0;
-    line-height: 1.5 ;
-    background-color: var(--color-bg) ; 
-    color: var(--color-text);
-    font-family: var(--font-body);
+  margin: 0;
+  line-height: 1.5;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
 }
 
-h1, h2, h3 {
-    /*color ärvs av body*/
-    line-height: 1.2;
-    margin: 0 0 0.5rem;
-    font-family: var(--font-heading);
-
+h1,
+h2,
+h3 {
+  /*color ärvs av body*/
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+  font-family: var(--font-heading);
 }
 p {
-    margin: 0 0 0.5rem;
+  margin: 0 0 0.5rem;
 }
 img {
-    max-width: 100%;
-    height: auto;
+  max-width: 100%;
+  height: auto;
 }
 a {
-   color: var(--color-muted);
+  color: var(--color-muted);
 }
-:focus-visible{
-    outline: 3px solid var(--color-bg);
-    outline-offset: 3px;
+:focus-visible {
+  outline: 3px solid var(--color-bg);
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  h3 {
+    font-size: 1.1rem;
+  }
 }

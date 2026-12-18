@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="sv">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- SEO: egen titel och beskrivning på varje sida -->
     <title>Mina projekt - Magdalena Andersson</title>
-    <meta name="description" content="Information om mina projekt.">
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Information om mina projekt." />
+    <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
   </head>
   <body>
@@ -14,16 +14,28 @@
       <!-- aria-label och aria-current: skärmläsaren säger vilken meny det är och vilken sida man står på -->
       <nav class="main-nav" aria-label="Huvudmeny">
         <ul class="main-nav__list">
-          <li class="main-nav__item"><a class="main-nav__link" href="index.html">Om mig</a></li>
-          <li class="main-nav__item"><a class="main-nav__link" href="kompetenser.html">Kompetenser</a></li>
-          <li class="main-nav__item"><a class="main-nav__link" href="projekt.html" aria-current="page">Projekt</a></li>
-          <li class="main-nav__item"><a class="main-nav__link" href="utbildning.html">Utbildning</a></li>
-          <li class="main-nav__item"><a class="main-nav__link" href="cv.html">CV</a></li>
-          <li class="main-nav__item"><a class="main-nav__link" href="kontakt.html">Kontakt</a></li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="index.html">Om mig</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="kompetenser.html">Kompetenser</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="projekt.html" aria-current="page"
+              >Projekt</a
+            >
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="utbildning.html">Utbildning</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="cv.html">CV</a>
+          </li>
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="kontakt.html">Kontakt</a>
+          </li>
         </ul>
       </nav>
-
-      
     </header>
 
     <main>
@@ -35,40 +47,69 @@
         <!-- Rubrikordning: h1 → h2 → h3, inga nivåer hoppas över -->
         <h2 class="project__title">Tidigare projekt</h2>
 
-        <!-- article: varje projekt är en fristående del. BEM: project-card är ett eget block som kan återanvändas -->
-        <article class="project-card">
-          <h3 class="project-card__title">Projekt 1: Personlig webbplats</h3>
-          <p class="project-card__text">
-            Jag har skapat en personlig webbplats med HTML och CSS. Webbplatsen
-            presenterar mina kompetenser, erfarenheter och projekt.
-          </p>
-          <!-- JS: När man klickar visas eller döljs mer information om projektet i project__details -->
-          <button type="button" class="project-card__button" 
-            data-js-action="toggle-details" data-project-id="1">
-            Visa mer om projektet </button>
+        <div class="project__list">
+          <!-- article: varje projekt är en fristående del. BEM: project-card är ett eget block som kan återanvändas -->
+          <article class="project-card project-card--featured">
+            <h3 class="project-card__title">Projekt 1: Personlig webbplats</h3>
+            <p class="project-card__text">
+              Jag har skapat en personlig webbplats med HTML och CSS.
+              Webbplatsen presenterar mina kompetenser, erfarenheter och
+              projekt.
+            </p>
+            <!-- JS: När man klickar visas eller döljs mer information om projektet i project__details -->
+            <button
+              type="button"
+              class="project-card__button"
+              data-js-action="toggle-details"
+              data-project-id="1"
+            >
+              Visa mer om projektet
+            </button>
             <!-- hidden: rutan är dold tills JS visar den. data-project-id kopplar ihop rutan med rätt knapp -->
-            <div class="project-card__details" data-js-target="project-details" data-project-id="1" hidden>
-              <p class="project-card__text"> Tekniker: HTML och CSS, jag lärde mig att bygga en tydlig struktur med semantiska taggar.</p>
-            </div>       
-        </article>
-
-        <article class="project-card">
-          <h3 class="project-card__title">Projekt 2: Databasprojekt</h3>
-          <p class="project-card__text">
-            Jag har arbetat med att skapa och hantera en databas där information
-            kan lagras, organiseras och hämtas.
-          </p>
-          <!-- JS: När man klickar visas eller döljs mer information om projektet i project-details -->
-          <button type="button" class="project-card__button" 
-            data-js-action="toggle-details" data-project-id="2">
-            Visa mer om projektet </button>
-            <div class="project-card__details" data-js-target="project-details" data-project-id="2" hidden>
-              <p class="project-card__text"> Tekniker: SQL, jag lärde mig att skapa tabeller, skriva frågor och hantera data.</p>
+            <div
+              class="project-card__details"
+              data-js-target="project-details"
+              data-project-id="1"
+              hidden
+            >
+              <p class="project-card__text">
+                Tekniker: HTML och CSS, jag lärde mig att bygga en tydlig
+                struktur med semantiska taggar.
+              </p>
             </div>
-        </article>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-card__title">Projekt 2: Databasprojekt</h3>
+            <p class="project-card__text">
+              Jag har arbetat med att skapa och hantera en databas där
+              information kan lagras, organiseras och hämtas.
+            </p>
+            <!-- JS: När man klickar visas eller döljs mer information om projektet i project-details -->
+            <button
+              type="button"
+              class="project-card__button"
+              data-js-action="toggle-details"
+              data-project-id="2"
+            >
+              Visa mer om projektet
+            </button>
+            <div
+              class="project-card__details"
+              data-js-target="project-details"
+              data-project-id="2"
+              hidden
+            >
+              <p class="project-card__text">
+                Tekniker: SQL, jag lärde mig att skapa tabeller, skriva frågor
+                och hantera data.
+              </p>
+            </div>
+          </article>
+        </div>
       </section>
     </main>
-    
+
     <footer class="site-footer">
       <p class="site-footer__text">Kontakta mig</p>
       <!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas -->
