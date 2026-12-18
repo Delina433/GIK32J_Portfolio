@@ -1,24 +1,27 @@
-/*Flexbox och Grid*/
+/*Flexbox och Grid: Hur saker plaseras*/
 
+
+main{
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 2rem;
+}
 /* ===== Delina 1: header, meny, footer, profil ===== */
 .site-header {
   background-color: var(--color-primary);
   padding: 1rem 2rem;
   
 }
-main{
-  max-width: 75rem;
-  margin: 0 auto;
-  padding: 2rem;
-}
+
 .main-nav {
 }
+/*flexbox: menylänkarna på en rad, centrerade*/
 .main-nav__list {
   display: flex;
   justify-content: center;
-  gap: 25px;
+  gap: 1.5rem;
   list-style: none;
-  padding: 15px;
+  padding: 1rem;
   margin: 0;
 }
 
@@ -28,17 +31,46 @@ main{
 .main-nav__item {
 }
 .site-footer {
-  margin-top: 48px;
-  padding-top: 16px;
-  border-top: 1px solid #ccc;
+  margin-top: 3rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--color-accent);
+  background-color: var(--color-primary);
 }
 .profile {
 }
-.profile__figure {
+
+.contact-form {
+  max-width: 43.75rem;
+  margin: 0 auto;
 }
-.contact-form__form {
+
+/*Flexbox: radioknappen och texten bredvid varandra*/
+.contact-form__option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
 }
 .thank-you {
+  max-width: 43.75rem;
+  margin: 3.75rem auto;
+  padding: 2rem;
+  background-color: var(--color-surface);
+  border-radius: 12px;
+  text-align: center;
+}
+
+/*Mobil: menyn får radbryta och länkarna blir mindre*/
+@media(max-width: 37.5rem){
+  .main-nav__list{
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.625rem;
+  }
+  .main-nav__link{
+    font-size: 1rem;
+    padding: 0.5rem;
+  }
 }
 
 
