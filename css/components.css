@@ -1,4 +1,4 @@
-/*kort, knappar, formulär och navigation*/
+/*kort, knappar, formulär och navigation: hur saker ser ut*/
 
 /* ===== Delina 1: meny, footer, profil, kontakt, tack ===== */
 .main-nav__link {
@@ -6,60 +6,123 @@
   min-height: 24px;
   padding: 8px 12px;
   font-size: 24px;
+  font-weight: bold;
   text-decoration: none;
-  color: black;
+  color: var(--color-surface);
 }
 .main-nav__link:hover {
   text-decoration: underline;
 }
+/*Footer(alla)*/
 .site-footer__text {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--color-surface);
 }
 .site-footer__link {
   display: inline-block;
   padding: 12px;
   min-height: 44px;
   min-width: 44px;
+  color: var(--color-surface);
 }
 .site-footer__button {
   padding: 12px 20px;
   min-height: 44px;
   min-width: 44px;
   margin: 8px;
+  border-radius: 8px;
   cursor: pointer;
 }
-.site-footer__message {
+.site-footer__button:hover{
+  background-color: var(--color-primary);
+  color: white;
 }
+.site-footer__message {
+  font-size: 15px;
+  color: var(--color-surface);
+}
+/*Profil (index.html)*/
 .profile__heading {
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 24px;
+}
+.profile__figure {
+  margin: 24px 0;
+  text-align: center;
 }
 .profile__image {
+  display: block;
+  width: 100%;
+  max-width: 740px;
+  margin: 0 auto;
+  border-radius: 12px;
 }
 .profile__caption {
+  margin-top: 12px;
+  color: var(--color-muted);
+  font-size: 14px;
 }
 .profile__text {
-}
-.contact-form {
-}
-.contact-form__heading {
-}
-.contact-form__field {
+  font-size: 17px;
+  line-height: 1.7;
   margin-bottom: 16px;
 }
+/*kontaktformulär (kontakt.html)*/
+.contact-form__heading {
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 24px;
+}
+.contact-form__form {
+  background-color: var(--color-surface);
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+.contact-form__field {
+  margin-bottom: 20px;
+}
 .contact-form__label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
 }
 .contact-form__input {
 }
 .contact-form__select {
 }
 .contact-form__group {
+  border: 1px solid var(--color-accent);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+
 }
-.contact-form__option {
-}
+
 .contact-form__radio {
+  accent-color: var(--color-primary);
 }
 .contact-form__textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--color-muted);
+  border-radius: 6px;
+  font: inherit;
 }
 .contact-form__button {
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  padding: 0.75rem 1.5rem;
+  min-height: 2.75rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+
 }
+.contact-form__button:hover{
+  background-color: var(--color-muted);
+}
+/*tack- sidam (thanck php)*/
 .thank-you__heading {
 }
 .thank-you__text {
