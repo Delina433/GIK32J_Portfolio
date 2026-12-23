@@ -14,6 +14,7 @@ main {
 /*flexbox: menylänkarna på en rad, centrerade*/
 .main-nav__list {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 1.5rem;
   list-style: none;
@@ -32,7 +33,7 @@ main {
   align-items: center;
   gap: 0.5rem 1rem;
 }
-/**Rubriken och meddelandet tar hela raden */
+/**Rubriken och meddelandet tar hela raden*/
 .site-footer__text,
 .site-footer__message{
   flex-basis: 100%;
@@ -59,12 +60,23 @@ main {
   text-align: center;
 }
 
-/*Mobil: menyn får radbryta och länkarna blir mindre*/
+/*Mobil: menyn får radbrytna och kanterna blir mindre*/
 @media (max-width: 37.5rem) {
   .main-nav__list {
-    flex-wrap: wrap;
     gap: 0.5rem;
     padding: 0.625rem;
+  }
+  main{
+    padding: 1rem ;
+  }
+
+  .site-header{
+    padding: 0.5rem 1rem;
+  }
+
+  .thank-you{
+    margin: 1.5rem auto;
+    padding: 1.25rem;
   }
  
 }
