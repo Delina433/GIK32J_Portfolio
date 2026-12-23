@@ -3,9 +3,9 @@
 /* ===== Delina 1: meny, footer, profil, kontakt, tack ===== */
 .main-nav__link {
   display: inline-block;
-  min-height: 24px;
-  padding: 8px 12px;
-  font-size: 24px;
+  min-height: 1.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 1.5rem;
   font-weight: bold;
   text-decoration: none;
   color: var(--color-surface);
@@ -27,9 +27,9 @@
 }
 .site-footer__link {
   display: inline-block;
-  padding: 12px;
-  min-height: 44px;
-  min-width: 44px;
+  padding: 0.75rem;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
   color: var(--color-surface);
 }
 .site-footer__button {
@@ -56,39 +56,39 @@
 }
 
 .site-footer__message {
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--color-surface);
 }
 /*Profil (index.html)*/
 .profile__heading {
-  font-size: clamp(28px, 5vw, 40px);
-  margin-bottom: 24px;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  margin-bottom: 1.5rem;
 }
 .profile__figure {
-  margin: 24px 0;
+  margin: 1.5rem 0;
   text-align: center;
 }
 .profile__image {
   display: block;
   width: 100%;
-  max-width: 740px;
+  max-width: 46.25rem;
   margin: 0 auto;
   border-radius: 12px;
 }
 .profile__caption {
-  margin-top: 12px;
+  margin-top: 0.75rem;
   color: var(--color-muted);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 .profile__text {
-  font-size: 17px;
+  font-size: 1.0625rem;
   line-height: 1.7;
-  margin-bottom: 16px;
+  margin-bottom: 1rem;
 }
 /*kontaktformulär (kontakt.html)*/
 .contact-form__heading {
-  font-size: clamp(28px, 5vw, 40px);
-  margin-bottom: 24px;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  margin-bottom: 1.5rem;
 }
 .contact-form__form {
   background-color: var(--color-surface);
@@ -96,7 +96,7 @@
   border-radius: 12px;
 }
 .contact-form__field {
-  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
 }
 .contact-form__label {
   display: block;
