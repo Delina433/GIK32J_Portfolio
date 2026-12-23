@@ -11,11 +11,10 @@ main {
   padding: 1rem 2rem;
 }
 
-.main-nav {
-}
 /*flexbox: menylänkarna på en rad, centrerade*/
 .main-nav__list {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 1.5rem;
   list-style: none;
@@ -23,17 +22,21 @@ main {
   margin: 0;
 }
 
-.main-nav__list:hover {
-}
-.main-nav__item {
-}
 .site-footer {
   margin-top: 3rem;
   padding: 1.5rem;
   border-top: 1px solid var(--color-accent);
   background-color: var(--color-primary);
+  /*Flexbox: länkar och knapp på en rad, radbryts på mobil*/
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
 }
-.profile {
+/**Rubriken och meddelandet tar hela raden*/
+.site-footer__text,
+.site-footer__message{
+  flex-basis: 100%;
 }
 
 .contact-form {
@@ -57,17 +60,25 @@ main {
   text-align: center;
 }
 
-/*Mobil: menyn får radbryta och länkarna blir mindre*/
+/*Mobil: menyn får radbrytna och kanterna blir mindre*/
 @media (max-width: 37.5rem) {
   .main-nav__list {
-    flex-wrap: wrap;
     gap: 0.5rem;
     padding: 0.625rem;
   }
-  .main-nav__link {
-    font-size: 1rem;
-    padding: 0.5rem;
+  main{
+    padding: 1rem ;
   }
+
+  .site-header{
+    padding: 0.5rem 1rem;
+  }
+
+  .thank-you{
+    margin: 1.5rem auto;
+    padding: 1.25rem;
+  }
+ 
 }
 
 /* ===== Bernice 2: projekt, kompetenser, utbildning, CV ===== */

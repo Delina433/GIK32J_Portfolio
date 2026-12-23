@@ -54,7 +54,7 @@ $text = $_POST['text'] ?? "";
   <footer class="site-footer">
     <p class="site-footer__text">Kontakta mig</p>
   
-    <!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas --><!-- alt läses upp för den som inte ser bilden. width och height reserverar ytan innan bilden laddas -->
+    <!-- Kontaktlänkar: mailto öppnar e-postprogrammet -->
     <a class="site-footer__link" href="mailto:magdalena.andersson@example.com">Skicka e-post till mig</a>
     <a class="site-footer__link" href="https://www.linkedin.com">Magdalena på LinkedIn</a>
 
