@@ -103,10 +103,7 @@
   margin-bottom: 0.5rem;
   font-weight: 500;
 }
-.contact-form__input {
-}
-.contact-form__select {
-}
+
 .contact-form__group {
   border: 1px solid var(--color-accent);
   border-radius: 0.5rem;
@@ -117,12 +114,20 @@
 .contact-form__radio {
   accent-color: var(--color-primary);
 }
+.contact-form__input,
+.contact-form__select,
 .contact-form__textarea {
   width: 100%;
+  min-height: 2.75rem;
   padding: 0.75rem;
   border: 1px solid var(--color-muted);
   border-radius: 6px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
   font: inherit;
+}
+.contact-form__textarea{
+  min-height: 8rem;
 }
 .contact-form__button {
   background-color: var(--color-primary);
