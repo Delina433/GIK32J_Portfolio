@@ -26,6 +26,16 @@ main {
   padding: 1.5rem;
   border-top: 1px solid var(--color-accent);
   background-color: var(--color-primary);
+  /*Flexbox: länkar och knapp på en rad, radbryts på mobil*/
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+/**Rubriken och meddelandet tar hela raden */
+.site-footer__text,
+.site-footer__message{
+  flex-basis: 100%;
 }
 
 .contact-form {
