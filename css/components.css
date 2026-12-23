@@ -142,7 +142,7 @@
   border-radius: 6px;
 }
 .thank-you__link:hover {
-  background-color: var(--color-muted);
+  background-color: var(--color-featured);
 }
 
 /* ===== Bernice 2: projekt, kompetenser, utbildning, CV ===== */
