@@ -136,7 +136,7 @@
 .thank-you__heading {
   color: var(--color-primary);
   font-size: clamp(1.65rem, 5vw, 2.25rem);
-  margin-bottom: 1.5;
+  margin-bottom: 1.5rem;
 }
 .thank-you__text {
   font-size: 1.06rem;
