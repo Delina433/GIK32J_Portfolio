@@ -41,7 +41,7 @@ a {
   color: var(--color-muted);
 }
 :focus-visible {
-  outline: 3px solid var(--color-bg);
+  outline: 3px solid var(--color-primary);
   outline-offset: 3px;
 }
 

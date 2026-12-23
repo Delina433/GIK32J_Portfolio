@@ -13,6 +13,12 @@
 .main-nav__link:hover {
   text-decoration: underline;
 }
+@media (max-width: 35.5rem){
+   .main-nav__link {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+  }
+}
 /*Footer(alla)*/
 .site-footer__text {
   font-size: 24px;
@@ -38,6 +44,12 @@
   background-color: var(--color-primary);
   color: white;
 }
+.main-nav__link:focus-visible,
+.site-footer__link:focus-visible,
+.site-footer__button:focus-visible {
+  outline-color: var(--color-surface);
+}
+
 .site-footer__message {
   font-size: 15px;
   color: var(--color-surface);
