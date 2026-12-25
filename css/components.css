@@ -251,5 +251,8 @@
   padding: 1.25rem;
   border-radius: 8px;
   line-height: 1.6;
+  height: auto;
+  min-width: 0; /* Förhindrar att texten bryts utanför kortet */
+  word-wrap: break-word; /* Bryter långa ord */
   overflow-wrap: anywhere;
 }
