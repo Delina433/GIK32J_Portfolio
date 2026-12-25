@@ -146,7 +146,7 @@ main {
 }
 .cv__list {
   display: grid;
-  grid-template-columns: minmax(0, 2fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
   list-style: none;
   padding: 0;
@@ -156,13 +156,18 @@ main {
     margin-bottom: 0.3rem;
   }
 }
-/* mobile 600px eller mindre använder 16px padding  istället för 24px */
+/* mobile 600px eller mindre använder 6px padding  istället för 24px */
 @media (max-width: 600px) {
   .project,
   .skills,
   .education,
   .cv,
   .project-card {
+    padding: 1rem;
+  }
+}
+@media (max-width: 600px) {
+  .cv__item {
     padding: 1rem;
   }
 }
