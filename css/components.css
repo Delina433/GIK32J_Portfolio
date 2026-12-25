@@ -1,6 +1,6 @@
 /*kort, knappar, formulär och navigation: hur saker ser ut*/
 
-/* ===== Delina 1: meny, footer, profil, kontakt, tack ===== */
+/* ===== meny, footer, profil, kontakt, tack ===== */
 .main-nav__link {
   display: inline-block;
   min-height: 1.5rem;
@@ -16,7 +16,7 @@
 @media (max-width: 35.5rem) {
   .main-nav__link {
     font-size: 1.75rem;
-    padding: 0.75rem;
+    padding: 0.5rem;
   }
 }
 
@@ -158,7 +158,7 @@
   display: inline-block;
   margin-top: 1rem;
   padding: 0.75rem 1.5rem;
-  min-height: 2.75;
+  min-height: 2.75rem;
   background-color: var(--color-primary);
   color: var(--color-surface);
   text-decoration: none;
@@ -166,9 +166,10 @@
 }
 .thank-you__link:hover {
   background-color: var(--color-featured);
+  color: var(--color-text);
 }
 
-/* ===== Bernice 2: projekt, kompetenser, utbildning, CV ===== */
+/* ===== projekt, kompetenser, utbildning, CV ===== */
 
 /* projekt*/
 .project__heading {
@@ -250,4 +251,5 @@
   padding: 1.25rem;
   border-radius: 8px;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }

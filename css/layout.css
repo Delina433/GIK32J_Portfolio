@@ -5,7 +5,7 @@ main {
   margin: 0 auto;
   padding: 2rem;
 }
-/* ===== Delina 1: header, meny, footer, profil ===== */
+/* =====  header, meny, footer, profil ===== */
 .site-header {
   background-color: var(--color-primary);
   padding: 1rem 2rem;
@@ -80,11 +80,11 @@ main {
   }
 }
 
-/* ===== Bernice 2: projekt, kompetenser, utbildning, CV ===== */
+/* ===== projekt, kompetenser, utbildning, CV ===== */
 
 /*Grid: projektkort*/
 .project {
-  padding: 24px;
+  padding: 1.5rem;
 }
 .project-card {
   background-color: var(--color-surface);
@@ -163,6 +163,6 @@ main {
   .education,
   .cv,
   .project-card {
-    padding: 0.4rem;
+    padding: 1rem;
   }
 }
