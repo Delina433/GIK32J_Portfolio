@@ -13,9 +13,9 @@
 .main-nav__link:hover {
   text-decoration: underline;
 }
-@media (max-width: 35.5rem) {
+@media (max-width: 37.5rem) {
   .main-nav__link {
-    font-size: 1.75rem;
+    font-size: 1rem;
     padding: 0.5rem;
   }
 }
